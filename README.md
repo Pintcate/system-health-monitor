@@ -31,9 +31,9 @@ System Health Monitor is a Linux Bash automation tool designed to monitor CPU, R
 ## Project Structure
 
 ```text
-system-monitor/
+system-health-monitor/
 ├── alerts/
-│   └── telegram.conf
+│   └── telegram.conf.example
 ├── logs/
 │   ├── system-health.log
 │   └── alert-state
@@ -44,7 +44,7 @@ system-monitor/
 ## Installation and Usage
 
 1. Clone or download the project.
-2. Configure the Telegram bot credentials in `alerts/telegram.conf`.
+2. Copy alerts/telegram.conf.example to alerts/telegram.conf and add your Telegram bot credentials.
 3. Make the script executable:
 
    `chmod +x syswatch.sh`
@@ -89,18 +89,3 @@ This project demonstrates practical Linux administration, Bash automation, resou
 
 DevOps / Linux Administration Portfolio Project
 
-
-# System Monitor
-
-`syswatch.sh` reports CPU, memory, and root-filesystem usage, displays the
-results in the terminal, and appends each report to `logs/system-health.log`.
-
-## Run
-
-```bash
-./syswatch.sh
-```
-
-The script uses `top`, `free`, `df`, `awk`, and `bc`. The `alerts/` directory
-is reserved for alert-related files; the current script reports alerts in its
-output and log.
