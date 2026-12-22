@@ -164,38 +164,6 @@ echo
 echo "Overall Status: $OVERALL_STATUS"
 echo "========================================"
 
-
-# ========================================
-# SAVE RESULTS TO LOG
-# ========================================
-
-
-   # ========================================
-# SAVE RESULTS TO LOG
-# ========================================
-
-{
-    echo ""
-    echo "========================================"
-    echo "SYSTEM HEALTH MONITOR"
-    echo "========================================"
-    echo "Date: $DATE"
-    echo ""
-    echo "CPU Usage: $CPU_USAGE%"
-    echo "CPU Status: $CPU_STATUS"
-    echo ""
-    echo "RAM Usage: $RAM_USAGE%"
-    echo "RAM Status: $RAM_STATUS"
-    echo ""
-    echo "Disk Usage: $DISK_USAGE%"
-    echo "Disk Status: $DISK_STATUS"
-    echo ""
-    echo "Overall Status: $OVERALL_STATUS"
-    echo "========================================"
-    echo ""
-} >> "$LOG_FILE"
-
-
 # ========================================
 # SAVE RESULTS TO LOG
 # ========================================
@@ -220,3 +188,4 @@ echo "========================================"
     echo "========================================"
     echo ""
 } >> "$LOG_FILE"
+
